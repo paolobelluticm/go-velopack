@@ -6,7 +6,7 @@ import (
 	"os"
 	"strings"
 
-	"github.com/quaadgras/velopack-go/velopack"
+	"github.com/paolobelluticm/go-velopack/velopack"
 )
 
 var catch_early_logs []string
