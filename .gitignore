@@ -1,1 +1,5 @@
+# JetBrains IDEs
+.idea/
+*.iml
+
 examples/godot/releases
